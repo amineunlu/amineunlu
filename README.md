@@ -3,7 +3,7 @@
 Data Science & Analytics Student at Manisa Celal Bayar University. I enjoy working with data, software, and autonomous systems, from analytics and Python workflows to UAV/SİHA engineering and research projects.
 
 ## Now
-* Project lead (yürütücü) on a TÜBİTAK 2209-B project — application submitted, awaiting approval.
+* Project lead on a TÜBİTAK 2209-B project — application submitted, awaiting approval.
 * Working on a TEKNOFEST SİHA (UAV) project.
 
 ## Projects
@@ -17,5 +17,5 @@ Data Science & Analytics Student at Manisa Celal Bayar University. I enjoy worki
 * **Focus Areas:** Data Science & Analytics, Python, Git, UAV / SİHA Systems
 
 ## Contact
-* Email: amine.unl35@gmail.com[cite: 2]
-* LinkedIn: https://www.linkedin.com/in/amine-ünlü-13a18442b[cite: 2]
+* Email: amine.unl35@gmail.com
+* LinkedIn: https://www.linkedin.com/in/amine-ünlü-13a18442b
