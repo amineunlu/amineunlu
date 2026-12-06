@@ -1,7 +1,5 @@
 # Amine Ünlü   
 
-![Sleeping Cat](kedi1.gif)
-
 Data Science & Analytics Student at Manisa Celal Bayar University. I enjoy working with data, software, and autonomous systems, from analytics and Python workflows to research and simulation projects.
 
 ## Now
